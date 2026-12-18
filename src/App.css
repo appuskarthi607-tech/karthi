@@ -1,51 +1,49 @@
-* {
+/* Main website */
+body {
   margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
-.container {
   font-family: Arial, sans-serif;
+  background: #f4f6fb;
 }
 
-/* Navbar */
+/* Navigation bar */
 .navbar {
-  background-color: #222;
+  background: #172554;
+  padding: 20px;
+  display: flex;
+  justify-content: flex-end;
+  gap: 30px;
+}
+
+.navbar a {
   color: white;
-  padding: 20px 40px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
+  text-decoration: none;
+  font-size: 17px;
 }
 
-.navbar ul {
-  display: flex;
-  list-style: none;
-  gap: 25px;
+.navbar a:hover {
+  color: #38bdf8;
 }
 
-/* Welcome Section */
+/* Welcome section */
 .hero {
   text-align: center;
-  padding: 80px 20px;
-  background-color: #e8f0ff;
+  padding: 100px 20px;
+  background: linear-gradient(
+    120deg, #60a5fa, #a78bfa
+  );
+  color: white;
 }
 
 .hero h1 {
-  font-size: 40px;
-  margin-bottom: 15px;
+  font-size: 42px;
 }
 
-.hero p {
-  margin-bottom: 20px;
-}
-
-button {
-  background-color: #2563eb;
+.hero button {
+  background: #172554;
   color: white;
   padding: 12px 25px;
   border: none;
-  border-radius: 5px;
+  border-radius: 8px;
   cursor: pointer;
 }
 
@@ -55,12 +53,19 @@ button {
   justify-content: center;
   gap: 25px;
   padding: 40px;
+  flex-wrap: wrap;
 }
 
 .card {
-  background-color: #f2f2f2;
+  background: white;
   padding: 30px;
-  width: 220px;
+  width: 180px;
   text-align: center;
-  border-radius: 10px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px #0002;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
 }
